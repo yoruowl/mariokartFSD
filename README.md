@@ -7,9 +7,7 @@ A solo, early work-in-progress project that trains an end-to-end driving agent f
 This project is still in its early stages. The agent can complete one course on its own and almost finishes a second. It currently learns only to steer; while the agent is driving, the throttle is held down and it does not drift.
 
 ## Demo
-
-<!-- DEMO PLACEHOLDER: save a gameplay GIF as docs/demo.gif, then remove the placeholder line below. -->
-**Placeholder:** save a demo GIF as `docs/demo.gif` and replace this line with `![Demo](docs/demo.gif)`.
+![Demo](docs/demo.gif)
 
 ## How it works
 
